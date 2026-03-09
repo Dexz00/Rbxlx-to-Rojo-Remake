@@ -1,0 +1,15 @@
+{
+  "files": {
+    "ModuleScript.luau": {
+      "contents": {
+        "Bytes": "return {}\n"
+      }
+    },
+    "ModuleScript.meta.json": {
+      "contents": {
+        "Bytes": "{\n  \"ignoreUnknownInstances\": true\n}"
+      }
+    }
+  },
+  "tree": {}
+}

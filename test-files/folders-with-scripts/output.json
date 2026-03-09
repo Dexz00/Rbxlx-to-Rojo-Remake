@@ -1,0 +1,34 @@
+{
+  "files": {
+    "Folder": {
+      "contents": {
+        "Vfs": {
+          "files": {
+            "LocalScript.client.luau": {
+              "contents": {
+                "Bytes": "print(\"Hello world!\")\n"
+              }
+            },
+            "ModuleScript.luau": {
+              "contents": {
+                "Bytes": "local module = {}\n\nreturn module\n"
+              }
+            },
+            "Script.server.luau": {
+              "contents": {
+                "Bytes": "print(\"Hello world!\")\n"
+              }
+            },
+            "init.meta.json": {
+              "contents": {
+                "Bytes": "{\n  \"ignoreUnknownInstances\": true\n}"
+              }
+            }
+          },
+          "tree": {}
+        }
+      }
+    }
+  },
+  "tree": {}
+}

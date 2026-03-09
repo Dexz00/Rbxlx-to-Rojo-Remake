@@ -1,0 +1,76 @@
+{
+  "files": {
+    "Folder": {
+      "contents": {
+        "Vfs": {
+          "files": {
+            "init.meta.json": {
+              "contents": {
+                "Bytes": "{\n  \"ignoreUnknownInstances\": true\n}"
+              }
+            }
+          },
+          "tree": {}
+        }
+      }
+    },
+    "Folder/LocalScript": {
+      "contents": {
+        "Vfs": {
+          "files": {
+            "ModuleScript.luau": {
+              "contents": {
+                "Bytes": "local module = {}\n\nreturn module\n"
+              }
+            },
+            "init.client.luau": {
+              "contents": {
+                "Bytes": "print(\"Hello world!\")\n"
+              }
+            }
+          },
+          "tree": {}
+        }
+      }
+    },
+    "Folder/ModuleScript": {
+      "contents": {
+        "Vfs": {
+          "files": {
+            "ModuleScript.luau": {
+              "contents": {
+                "Bytes": "local module = {}\n\nreturn module\n"
+              }
+            },
+            "init.luau": {
+              "contents": {
+                "Bytes": "local module = {}\n\nreturn module\n"
+              }
+            }
+          },
+          "tree": {}
+        }
+      }
+    },
+    "Folder/Script": {
+      "contents": {
+        "Vfs": {
+          "files": {
+            "ModuleScript.luau": {
+              "contents": {
+                "Bytes": "local module = {}\n\nreturn module\n"
+              }
+            },
+            "init.server.luau": {
+              "contents": {
+                "Bytes": "print(\"Hello world!\")\n"
+              }
+            }
+          },
+          "tree": {}
+        }
+      }
+    }
+  },
+  "tree": {}
+}
